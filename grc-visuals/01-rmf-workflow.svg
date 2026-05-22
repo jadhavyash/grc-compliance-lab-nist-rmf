@@ -1,0 +1,49 @@
+<svg viewBox="0 0 900 420" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="420" fill="#0d1117"/>
+  <text x="450" y="34" text-anchor="middle" fill="#e6edf3" font-size="18" font-weight="600">NIST SP 800-53 RMF — 6-Step Assessment Cycle</text>
+  <text x="450" y="52" text-anchor="middle" fill="#7d8590" font-size="12">System: MODERATE impact · 52 controls assessed · FedRAMP aligned</text>
+  <rect x="30" y="72" width="125" height="72" rx="8" fill="#1d3461" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="92" y="100" text-anchor="middle" fill="#93c5fd" font-size="20">1</text>
+  <text x="92" y="118" text-anchor="middle" fill="#93c5fd" font-size="12" font-weight="600">CATEGORIZE</text>
+  <text x="92" y="134" text-anchor="middle" fill="#7d8590" font-size="10">FIPS 199</text>
+  <rect x="175" y="72" width="125" height="72" rx="8" fill="#1d3461" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="237" y="100" text-anchor="middle" fill="#93c5fd" font-size="20">2</text>
+  <text x="237" y="118" text-anchor="middle" fill="#93c5fd" font-size="12" font-weight="600">SELECT</text>
+  <text x="237" y="134" text-anchor="middle" fill="#7d8590" font-size="10">Control baselines</text>
+  <rect x="320" y="72" width="125" height="72" rx="8" fill="#1d4ed8" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="382" y="100" text-anchor="middle" fill="#fff" font-size="20">3</text>
+  <text x="382" y="118" text-anchor="middle" fill="#fff" font-size="12" font-weight="600">IMPLEMENT</text>
+  <text x="382" y="134" text-anchor="middle" fill="#bfdbfe" font-size="10">SSP documentation</text>
+  <rect x="465" y="72" width="125" height="72" rx="8" fill="#1d4ed8" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="527" y="100" text-anchor="middle" fill="#fff" font-size="20">4</text>
+  <text x="527" y="118" text-anchor="middle" fill="#fff" font-size="12" font-weight="600">ASSESS</text>
+  <text x="527" y="134" text-anchor="middle" fill="#bfdbfe" font-size="10">SAR + evidence</text>
+  <rect x="610" y="72" width="125" height="72" rx="8" fill="#065f46" stroke="#10b981" stroke-width="1.5"/>
+  <text x="672" y="100" text-anchor="middle" fill="#4ade80" font-size="20">5</text>
+  <text x="672" y="118" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="600">AUTHORIZE</text>
+  <text x="672" y="134" text-anchor="middle" fill="#6ee7b7" font-size="10">ATO package</text>
+  <rect x="755" y="72" width="125" height="72" rx="8" fill="#065f46" stroke="#10b981" stroke-width="1.5"/>
+  <text x="817" y="100" text-anchor="middle" fill="#4ade80" font-size="20">6</text>
+  <text x="817" y="118" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="600">MONITOR</text>
+  <text x="817" y="134" text-anchor="middle" fill="#6ee7b7" font-size="10">ConMon / POA&amp;M</text>
+  <line x1="155" y1="108" x2="173" y2="108" stroke="#3b82f6" stroke-width="1.5" marker-end="url(#ab)"/>
+  <line x1="300" y1="108" x2="318" y2="108" stroke="#3b82f6" stroke-width="1.5" marker-end="url(#ab)"/>
+  <line x1="445" y1="108" x2="463" y2="108" stroke="#60a5fa" stroke-width="1.5" marker-end="url(#ab)"/>
+  <line x1="590" y1="108" x2="608" y2="108" stroke="#60a5fa" stroke-width="1.5" marker-end="url(#ab)"/>
+  <line x1="735" y1="108" x2="753" y2="108" stroke="#10b981" stroke-width="1.5" marker-end="url(#ab)"/>
+  <rect x="30" y="178" width="840" height="30" rx="6" fill="#1f2937"/>
+  <text x="50" y="198" fill="#7d8590" font-size="11" font-weight="600">CONTROL FAMILY</text>
+  <text x="250" y="198" fill="#7d8590" font-size="11" font-weight="600">ASSESSED</text>
+  <text x="380" y="198" fill="#7d8590" font-size="11" font-weight="600">IMPLEMENTED</text>
+  <text x="520" y="198" fill="#7d8590" font-size="11" font-weight="600">PARTIAL</text>
+  <text x="640" y="198" fill="#7d8590" font-size="11" font-weight="600">NOT IMPLEMENTED</text>
+  <rect x="30" y="208" width="840" height="28" fill="#161b22"/><text x="50" y="227" fill="#e6edf3" font-size="12">AC — Access Control</text><text x="260" y="227" fill="#e6edf3" font-size="12">10</text><text x="390" y="227" fill="#4ade80" font-size="12">6</text><text x="525" y="227" fill="#fbbf24" font-size="12">3</text><text x="650" y="227" fill="#ef4444" font-size="12">1</text>
+  <rect x="30" y="236" width="840" height="28" fill="#0d1117"/><text x="50" y="255" fill="#e6edf3" font-size="12">AU — Audit &amp; Accountability</text><text x="260" y="255" fill="#e6edf3" font-size="12">8</text><text x="390" y="255" fill="#4ade80" font-size="12">5</text><text x="525" y="255" fill="#fbbf24" font-size="12">2</text><text x="650" y="255" fill="#ef4444" font-size="12">1</text>
+  <rect x="30" y="264" width="840" height="28" fill="#161b22"/><text x="50" y="283" fill="#e6edf3" font-size="12">IR — Incident Response</text><text x="260" y="283" fill="#e6edf3" font-size="12">6</text><text x="390" y="283" fill="#4ade80" font-size="12">4</text><text x="525" y="283" fill="#fbbf24" font-size="12">1</text><text x="650" y="283" fill="#ef4444" font-size="12">1</text>
+  <rect x="30" y="292" width="840" height="28" fill="#0d1117"/><text x="50" y="311" fill="#e6edf3" font-size="12">SI — System &amp; Info Integrity</text><text x="260" y="311" fill="#e6edf3" font-size="12">7</text><text x="390" y="311" fill="#4ade80" font-size="12">4</text><text x="525" y="311" fill="#fbbf24" font-size="12">2</text><text x="650" y="311" fill="#ef4444" font-size="12">1</text>
+  <rect x="30" y="320" width="840" height="28" fill="#161b22"/><text x="50" y="339" fill="#e6edf3" font-size="12" font-weight="500">Total</text><text x="260" y="339" fill="#e6edf3" font-size="12" font-weight="500">52</text><text x="390" y="339" fill="#4ade80" font-size="12" font-weight="500">32 (62%)</text><text x="525" y="339" fill="#fbbf24" font-size="12" font-weight="500">13 (25%)</text><text x="650" y="339" fill="#ef4444" font-size="12" font-weight="500">7 (13%)</text>
+  <rect x="30" y="365" width="840" height="40" rx="6" fill="#1f2937" stroke="#30363d" stroke-width="1"/>
+  <text x="50" y="382" fill="#7d8590" font-size="10" font-weight="600">DELIVERABLES PRODUCED</text>
+  <text x="50" y="397" fill="#e6edf3" font-size="11">SSP (50+ controls) · SAR (findings + management responses) · POA&amp;M (milestone tracking) · ATO package · ConMon plan</text>
+  <defs><marker id="ab" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3b82f6"/></marker></defs>
+</svg>
